@@ -1,0 +1,910 @@
+[
+  {
+    "name": "Loyola College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.loyolacollege.edu/",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 192.5
+      },
+      {
+        "name": "BBA",
+        "cutoff": 188.0
+      }
+    ]
+  },
+  {
+    "name": "Stella Maris College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://stellamariscollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Eng",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.A. VisCom",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 190.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 182.0
+      }
+    ]
+  },
+  {
+    "name": "The American College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://americancollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 185.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Ethiraj College for Women",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.ethirajcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com. Corp Sec",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.A. Eco",
+        "cutoff": 185.0
+      }
+    ]
+  },
+  {
+    "name": "Madras Christian College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.mcc.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Pub Ad",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.A. Jour",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 189.0
+      }
+    ]
+  },
+  {
+    "name": "Lady Doak College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.ladydoak.org/",
+    "courses": [
+      {
+        "name": "B.A. Eng",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Com. Prof Acc",
+        "cutoff": 180.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 172.0
+      }
+    ]
+  },
+  {
+    "name": "M.O.P. Vaishnav College for Women",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "[suspicious link removed]",
+    "courses": [
+      {
+        "name": "B.Com. Mktg Mgmt",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 184.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 186.0
+      }
+    ]
+  },
+  {
+    "name": "Queen Mary's College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.queenmarys.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Hist",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.A. Tamil",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "The New College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.thenewcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.A. Islamic St",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Guru Nanak College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.gurunanakcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com. Comp App",
+        "cutoff": 182.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 178.0
+      }
+    ]
+  },
+  {
+    "name": "Dwaraka Doss Goverdhan Doss Vaishnav College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.dgvaishnavcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 188.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 184.0
+      }
+    ]
+  },
+  {
+    "name": "Presidency College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://www.presidencycollegechennai.com/",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 180.0
+      }
+    ]
+  },
+  {
+    "name": "Justice Basheer Ahmed Sayeed College for Women",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.jbascollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com. Corp Sec",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.A. Tamil",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "The Madura College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.maduracollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Hist",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 178.0
+      }
+    ]
+  },
+  {
+    "name": "Mannar Thirumalai Naicker College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://mtnc.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Eng Lit",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Sourashtra College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://sourashtracollege.org/",
+    "courses": [
+      {
+        "name": "B.Com. Comp App",
+        "cutoff": 172.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Arul Anandar College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://aacta.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "St. Joseph's College of Arts and Science",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.stjosephscollege.in/",
+    "courses": [
+      {
+        "name": "B.A. Eng",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Com. Acc & Fin",
+        "cutoff": 185.0
+      }
+    ]
+  },
+  {
+    "name": "Soka Ikeda College of Arts and Science for Women",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.sokaike.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Corp Mgmt",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.A. VisCom",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Sindhi College of Arts and Science",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://sindhicollege.com/",
+    "courses": [
+      {
+        "name": "B.Com. Info Sys Mgmt",
+        "cutoff": 180.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 176.0
+      }
+    ]
+  },
+  {
+    "name": "Shrimathi Devkunvar Nanalal Bhatt Vaishnav College for Women",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.sdnbvc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 187.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 183.0
+      }
+    ]
+  },
+  {
+    "name": "D.R.B.C.C.C. Hindu College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.drbccc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.A. Hist",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "Vels University",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.velsuniv.ac.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 175.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Annai Violet Arts and Science College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://www.avasc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 160.0
+      }
+    ]
+  },
+  {
+    "name": "Pachaiyappa's College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "http://www.pachaiyappascollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 181.0
+      }
+    ]
+  },
+  {
+    "name": "Women's Christian College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://wcc.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Hist",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Com. Prof Acc",
+        "cutoff": 185.0
+      }
+    ]
+  },
+  {
+    "name": "Sri Meenakshi Government College for Women",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://www.smgcn.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "St. Thomas College of Arts and Science",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://stthomascollege.com/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 175.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 172.0
+      }
+    ]
+  },
+  {
+    "name": "S.I.V.E.T. College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.sivetcollege.org/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "A.M. Jain College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.amjaincollege.com/",
+    "courses": [
+      {
+        "name": "B.Com. Corp Sec",
+        "cutoff": 182.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 178.0
+      }
+    ]
+  },
+  {
+    "name": "Patrician College of Arts and Science",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.patriciancollege.ac.in/",
+    "courses": [
+      {
+        "name": "B.Com. Acc & Fin",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Shri Shankarlal Sundarbai Shasun Jain College for Women",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.shasuncollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.A. HRM",
+        "cutoff": 182.0
+      }
+    ]
+  },
+  {
+    "name": "Dr. Ambedkar Government Arts College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://www.draga.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Hist",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.A. Pol Sci",
+        "cutoff": 160.0
+      }
+    ]
+  },
+  {
+    "name": "Government Arts College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.gacm.ac.in/",
+    "courses": [
+      {
+        "name": "B.A. Tamil Lit",
+        "cutoff": 155.0
+      },
+      {
+        "name": "B.A. Hist",
+        "cutoff": 150.0
+      }
+    ]
+  },
+  {
+    "name": "Nadar Mahajana Sangam S. Vellaichamy Nadar College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://svnc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 170.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Thiagarajar College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.tce.edu/arts",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 180.0
+      }
+    ]
+  },
+  {
+    "name": "S.R.M. Arts and Science College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://srmasc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com. Info Sys Mgmt",
+        "cutoff": 178.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Mar Gregorios College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://www.margregorioscollege.ac.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.A. VisCom",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "Prince Shri Venkateshwara Arts and Science College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.psvcolleges.com/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 165.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 160.0
+      }
+    ]
+  },
+  {
+    "name": "A.A. Arts and Science College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.aacollege.org/",
+    "courses": [
+      {
+        "name": "B.A. Eng",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Com. Corp Sec",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "R.B. Gothi Jain College for Women",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://www.rbgjc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 175.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Asan Memorial College of Arts and Science",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.amcasc.in/",
+    "courses": [
+      {
+        "name": "B.A. Eng",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Adhi College of Arts and Science",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.adhicollege.com/arts-science/",
+    "courses": [
+      {
+        "name": "B.A. Eng Lit",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "St. Britto's College",
+    "location": "Chennai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://stbrittos.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.A. VisCom",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Madurai Institute of Social Sciences",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://miss-edu.in/",
+    "courses": [
+      {
+        "name": "B.A. SW",
+        "cutoff": 158.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 162.0
+      }
+    ]
+  },
+  {
+    "name": "Fatima College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.fatimacollegemdu.org/",
+    "courses": [
+      {
+        "name": "B.A. Hist",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.A. Eng Lit",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 180.0
+      }
+    ]
+  },
+  {
+    "name": "Yadava College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "http://yadavacollege.org/",
+    "courses": [
+      {
+        "name": "B.A. Eco",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Ayya Nadar Janaki Ammal College",
+    "location": "Sivakasi (close to Madurai)",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.anajacollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Com. Comp App",
+        "cutoff": 172.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "Sri Meenakshi Government College for Women",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.smgcn.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Hist",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "P.K.N. Arts and Science College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "http://www.pkncollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.A. Tamil Lit",
+        "cutoff": 155.0
+      },
+      {
+        "name": "B.Com",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "St. Justin's Arts and Science College",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.stjustins.ac.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 162.0
+      },
+      {
+        "name": "BBA",
+        "cutoff": 158.0
+      }
+    ]
+  },
+  {
+    "name": "Mangayarkarasi College of Arts and Science",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=https://www.mangayarkarasicollege.org/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.A. Eng",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "V.H.N.S.N. College",
+    "location": "Virudhunagar",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://www.vhnsn.in/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.A. Eco",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Senthamarai College of Arts and Science",
+    "location": "Madurai",
+    "type": "Arts",
+    "websiteUrl": "https://www.google.com/search?q=http://senthamaraicollege.org/",
+    "courses": [
+      {
+        "name": "B.Com",
+        "cutoff": 158.0
+      },
+      {
+        "name": "B.A. VisCom",
+        "cutoff": 155.0
+      }
+    ]
+  }
+]

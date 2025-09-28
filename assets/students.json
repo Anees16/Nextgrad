@@ -1,0 +1,902 @@
+[
+{
+"registrationNumber": "10001",
+"dob": "15/07/2004",
+"name": "Ananya Sharma",
+"schoolName": "Velammal Vidyalaya",
+"physicsMarks": 95,
+"chemistryMarks": 92,
+"mathsMarks": 98
+},
+{
+"registrationNumber": "10002",
+"dob": "20/09/2004",
+"name": "Prakash Singh",
+"schoolName": "PSBB Senior Secondary School",
+"physicsMarks": 88,
+"chemistryMarks": 90,
+"mathsMarks": 85
+},
+{
+"registrationNumber": "10003",
+"dob": "05/11/2003",
+"name": "Geetha Kumar",
+"schoolName": "Chennai Public School",
+"physicsMarks": 76,
+"chemistryMarks": 81,
+"mathsMarks": 79
+},
+{
+"registrationNumber": "10004",
+"dob": "10/03/2004",
+"name": "Santhosh Gupta",
+"schoolName": "National Model School",
+"physicsMarks": 91,
+"chemistryMarks": 94,
+"mathsMarks": 93
+},
+{
+"registrationNumber": "10005",
+"dob": "25/06/2004",
+"name": "Kavitha Reddy",
+"schoolName": "SRM Public School",
+"physicsMarks": 82,
+"chemistryMarks": 85,
+"mathsMarks": 87
+},
+{
+"registrationNumber": "10006",
+"dob": "18/02/2004",
+"name": "Arun Sankar",
+"schoolName": "The Ashok Leyland School",
+"physicsMarks": 97,
+"chemistryMarks": 96,
+"mathsMarks": 99
+},
+{
+"registrationNumber": "10007",
+"dob": "01/08/2003",
+"name": "Meera Menon",
+"schoolName": "Bhavan's Rajaji Vidyashram",
+"physicsMarks": 70,
+"chemistryMarks": 75,
+"mathsMarks": 68
+},
+{
+"registrationNumber": "10008",
+"dob": "22/12/2004",
+"name": "Divya Rao",
+"schoolName": "Maharishi Vidya Mandir",
+"physicsMarks": 93,
+"chemistryMarks": 91,
+"mathsMarks": 95
+},
+{
+"registrationNumber": "10009",
+"dob": "09/05/2004",
+"name": "Ajay Raj",
+"schoolName": "Chettinad Vidyashram",
+"physicsMarks": 84,
+"chemistryMarks": 87,
+"mathsMarks": 89
+},
+{
+"registrationNumber": "10010",
+"dob": "03/01/2004",
+"name": "Nandhini Murugan",
+"schoolName": "St. John's International Residential School",
+"physicsMarks": 90,
+"chemistryMarks": 89,
+"mathsMarks": 92
+},
+{
+"registrationNumber": "10011",
+"dob": "08/04/2004",
+"name": "Kishore Kumar",
+"schoolName": "Sishya School",
+"physicsMarks": 78,
+"chemistryMarks": 83,
+"mathsMarks": 80
+},
+{
+"registrationNumber": "10012",
+"dob": "14/06/2004",
+"name": "Latha Devi",
+"schoolName": "Velammal Vidyalaya",
+"physicsMarks": 96,
+"chemistryMarks": 97,
+"mathsMarks": 95
+},
+{
+"registrationNumber": "10013",
+"dob": "19/09/2003",
+"name": "Ganesh Ram",
+"schoolName": "Chinmaya Vidyalaya",
+"physicsMarks": 85,
+"chemistryMarks": 84,
+"mathsMarks": 86
+},
+{
+"registrationNumber": "10014",
+"dob": "27/11/2004",
+"name": "Harini Priya",
+"schoolName": "DAV Public School",
+"physicsMarks": 92,
+"chemistryMarks": 95,
+"mathsMarks": 91
+},
+{
+"registrationNumber": "10015",
+"dob": "02/03/2004",
+"name": "Surya Mohan",
+"schoolName": "Mahatma Gandhi School",
+"physicsMarks": 79,
+"chemistryMarks": 82,
+"mathsMarks": 77
+},
+{
+"registrationNumber": "10016",
+"dob": "06/08/2003",
+"name": "Meena Sharma",
+"schoolName": "Don Bosco School",
+"physicsMarks": 98,
+"chemistryMarks": 99,
+"mathsMarks": 97
+},
+{
+"registrationNumber": "10017",
+"dob": "11/10/2004",
+"name": "Ajay Menon",
+"schoolName": "The Schram Academy",
+"physicsMarks": 86,
+"chemistryMarks": 85,
+"mathsMarks": 88
+},
+{
+"registrationNumber": "10018",
+"dob": "23/04/2004",
+"name": "Pooja Patel",
+"schoolName": "American International School Chennai",
+"physicsMarks": 94,
+"chemistryMarks": 93,
+"mathsMarks": 96
+},
+{
+"registrationNumber": "10019",
+"dob": "07/07/2004",
+"name": "Sanjay Rao",
+"schoolName": "Kendriya Vidyalaya",
+"physicsMarks": 80,
+"chemistryMarks": 78,
+"mathsMarks": 82
+},
+{
+"registrationNumber": "10020",
+"dob": "16/01/2004",
+"name": "Kavya Murthy",
+"schoolName": "Montfort School",
+"physicsMarks": 89,
+"chemistryMarks": 88,
+"mathsMarks": 90
+},
+{
+"registrationNumber": "10021",
+"dob": "29/05/2004",
+"name": "Varun Rajan",
+"schoolName": "Vels Vidhyashram",
+"physicsMarks": 75,
+"chemistryMarks": 78,
+"mathsMarks": 73
+},
+{
+"registrationNumber": "10022",
+"dob": "04/09/2003",
+"name": "Swetha Krishnan",
+"schoolName": "Sree Sankara Senior Secondary School",
+"physicsMarks": 91,
+"chemistryMarks": 93,
+"mathsMarks": 90
+},
+{
+"registrationNumber": "10023",
+"dob": "13/12/2004",
+"name": "Pranav Shankar",
+"schoolName": "SBOA School and Junior College",
+"physicsMarks": 83,
+"chemistryMarks": 86,
+"mathsMarks": 85
+},
+{
+"registrationNumber": "10024",
+"dob": "21/02/2004",
+"name": "Deepika Iyer",
+"schoolName": "Velammal International School",
+"physicsMarks": 96,
+"chemistryMarks": 95,
+"mathsMarks": 98
+},
+{
+"registrationNumber": "10025",
+"dob": "30/08/2004",
+"name": "Rohan Kumar",
+"schoolName": "Vani Vidyalaya",
+"physicsMarks": 72,
+"chemistryMarks": 74,
+"mathsMarks": 70
+},
+{
+"registrationNumber": "10026",
+"dob": "05/01/2004",
+"name": "Ananya Nair",
+"schoolName": "Vidya Mandir Senior Secondary School",
+"physicsMarks": 90,
+"chemistryMarks": 92,
+"mathsMarks": 89
+},
+{
+"registrationNumber": "10027",
+"dob": "18/03/2004",
+"name": "Vivek Patel",
+"schoolName": "Lady Andal Venkatasubba Rao Matriculation Higher Secondary School",
+"physicsMarks": 85,
+"chemistryMarks": 88,
+"mathsMarks": 87
+},
+{
+"registrationNumber": "10028",
+"dob": "26/06/2004",
+"name": "Lakshmi Iyer",
+"schoolName": "Bharathi Vidya Bhavan",
+"physicsMarks": 97,
+"chemistryMarks": 96,
+"mathsMarks": 99
+},
+{
+"registrationNumber": "10029",
+"dob": "04/09/2003",
+"name": "Ajith Kumar",
+"schoolName": "Maharishi Vidya Mandir, Chetpet",
+"physicsMarks": 79,
+"chemistryMarks": 76,
+"mathsMarks": 80
+},
+{
+"registrationNumber": "10030",
+"dob": "12/11/2004",
+"name": "Shruti Rao",
+"schoolName": "DAV School, Adambakkam",
+"physicsMarks": 88,
+"chemistryMarks": 90,
+"mathsMarks": 92
+},
+{
+"registrationNumber": "10031",
+"dob": "17/02/2004",
+"name": "Suresh Mani",
+"schoolName": "Sri Sankara Senior Secondary School, Adyar",
+"physicsMarks": 81,
+"chemistryMarks": 84,
+"mathsMarks": 82
+},
+{
+"registrationNumber": "10032",
+"dob": "25/07/2004",
+"name": "Gayathri Devi",
+"schoolName": "St. Bede's Anglo Indian Higher Secondary School",
+"physicsMarks": 94,
+"chemistryMarks": 91,
+"mathsMarks": 93
+},
+{
+"registrationNumber": "10033",
+"dob": "08/05/2004",
+"name": "Prem Prakash",
+"schoolName": "PSBB K.K.Nagar",
+"physicsMarks": 77,
+"chemistryMarks": 79,
+"mathsMarks": 76
+},
+{
+"registrationNumber": "10034",
+"dob": "14/08/2003",
+"name": "Nisha Krishnan",
+"schoolName": "Chinmaya Vidyalaya, Virugambakkam",
+"physicsMarks": 95,
+"chemistryMarks": 97,
+"mathsMarks": 94
+},
+{
+"registrationNumber": "10035",
+"dob": "03/10/2004",
+"name": "Vignesh Subramanian",
+"schoolName": "Kendriya Vidyalaya, IIT Campus",
+"physicsMarks": 89,
+"chemistryMarks": 88,
+"mathsMarks": 90
+},
+{
+"registrationNumber": "10036",
+"dob": "20/01/2004",
+"name": "Aishwarya Menon",
+"schoolName": "The School KFI",
+"physicsMarks": 93,
+"chemistryMarks": 95,
+"mathsMarks": 91
+},
+{
+"registrationNumber": "10037",
+"dob": "28/06/2004",
+"name": "Dhruv Malhotra",
+"schoolName": "Aditya Vidyashram Residential School",
+"physicsMarks": 82,
+"chemistryMarks": 85,
+"mathsMarks": 83
+},
+{
+"registrationNumber": "10038",
+"dob": "07/11/2003",
+"name": "Sruthi Ramesh",
+"schoolName": "Zion Matriculation Higher Secondary School",
+"physicsMarks": 98,
+"chemistryMarks": 99,
+"mathsMarks": 100
+},
+{
+"registrationNumber": "10039",
+"dob": "02/03/2004",
+"name": "Kavin Raj",
+"schoolName": "The American School of Chennai",
+"physicsMarks": 75,
+"chemistryMarks": 78,
+"mathsMarks": 77
+},
+{
+"registrationNumber": "10040",
+"dob": "10/05/2004",
+"name": "Janani Rangarajan",
+"schoolName": "Chettinad Vidyashram, Chennai",
+"physicsMarks": 91,
+"chemistryMarks": 93,
+"mathsMarks": 92
+},
+{
+"registrationNumber": "10041",
+"dob": "19/08/2004",
+"name": "Gokul Senthil",
+"schoolName": "Maharishi Vidya Mandir, Thiruvanmiyur",
+"physicsMarks": 84,
+"chemistryMarks": 87,
+"mathsMarks": 86
+},
+{
+"registrationNumber": "10042",
+"dob": "24/10/2003",
+"name": "Priya Vasanth",
+"schoolName": "Sishya School, OMR",
+"physicsMarks": 96,
+"chemistryMarks": 95,
+"mathsMarks": 97
+},
+{
+"registrationNumber": "10043",
+"dob": "06/01/2004",
+"name": "Vijay Shankar",
+"schoolName": "Velammal Bodhi Campus",
+"physicsMarks": 73,
+"chemistryMarks": 76,
+"mathsMarks": 71
+},
+{
+"registrationNumber": "10044",
+"dob": "15/04/2004",
+"name": "Nithya Anand",
+"schoolName": "PSBB Millennium School",
+"physicsMarks": 90,
+"chemistryMarks": 92,
+"mathsMarks": 89
+},
+{
+"registrationNumber": "10045",
+"dob": "23/07/2004",
+"name": "Arun Prakash",
+"schoolName": "Chennai Public School, Anna Nagar",
+"physicsMarks": 85,
+"chemistryMarks": 88,
+"mathsMarks": 87
+},
+{
+"registrationNumber": "10046",
+"dob": "11/09/2003",
+"name": "Shraddha Raghavan",
+"schoolName": "SBOA School, Chennai",
+"physicsMarks": 94,
+"chemistryMarks": 96,
+"mathsMarks": 93
+},
+{
+"registrationNumber": "10047",
+"dob": "30/11/2004",
+"name": "Deepak Sekar",
+"schoolName": "St. Patrick's Matriculation Higher Secondary School",
+"physicsMarks": 81,
+"chemistryMarks": 84,
+"mathsMarks": 82
+},
+{
+"registrationNumber": "10048",
+"dob": "08/02/2004",
+"name": "Sanjana Prabhu",
+"schoolName": "Good Shepherd Convent Higher Secondary School",
+"physicsMarks": 97,
+"chemistryMarks": 98,
+"mathsMarks": 99
+},
+{
+"registrationNumber": "10049",
+"dob": "17/05/2004",
+"name": "Venkatesh Ravi",
+"schoolName": "Holy Angels' Anglo Indian Higher Secondary School",
+"physicsMarks": 76,
+"chemistryMarks": 79,
+"mathsMarks": 75
+},
+{
+"registrationNumber": "10050",
+"dob": "25/08/2004",
+"name": "Madhumitha Hari",
+"schoolName": "Velammal Vidyalaya",
+"physicsMarks": 89,
+"chemistryMarks": 91,
+"mathsMarks": 88
+},
+{
+"registrationNumber": "10051",
+"dob": "01/01/2004",
+"name": "Aditya S",
+"schoolName": "Maharishi Vidya Mandir",
+"physicsMarks": 95,
+"chemistryMarks": 93,
+"mathsMarks": 96
+},
+{
+"registrationNumber": "10052",
+"dob": "02/02/2004",
+"name": "Bhavya G",
+"schoolName": "The Schram Academy",
+"physicsMarks": 88,
+"chemistryMarks": 89,
+"mathsMarks": 90
+},
+{
+"registrationNumber": "10053",
+"dob": "03/03/2004",
+"name": "Charan P",
+"schoolName": "DAV Public School",
+"physicsMarks": 77,
+"chemistryMarks": 78,
+"mathsMarks": 80
+},
+{
+"registrationNumber": "10054",
+"dob": "04/04/2004",
+"name": "Deepak R",
+"schoolName": "Vani Vidyalaya",
+"physicsMarks": 92,
+"chemistryMarks": 95,
+"mathsMarks": 91
+},
+{
+"registrationNumber": "10055",
+"dob": "05/05/2004",
+"name": "Esha K",
+"schoolName": "Velammal Vidyalaya",
+"physicsMarks": 80,
+"chemistryMarks": 82,
+"mathsMarks": 85
+},
+{
+"registrationNumber": "10056",
+"dob": "06/06/2004",
+"name": "Farah A",
+"schoolName": "PSBB Senior Secondary School",
+"physicsMarks": 98,
+"chemistryMarks": 97,
+"mathsMarks": 99
+},
+{
+"registrationNumber": "10057",
+"dob": "07/07/2004",
+"name": "Gautam V",
+"schoolName": "St. John's International Residential School",
+"physicsMarks": 70,
+"chemistryMarks": 72,
+"mathsMarks": 75
+},
+{
+"registrationNumber": "10058",
+"dob": "08/08/2004",
+"name": "Harshitha M",
+"schoolName": "Sishya School",
+"physicsMarks": 93,
+"chemistryMarks": 91,
+"mathsMarks": 94
+},
+{
+"registrationNumber": "10059",
+"dob": "09/09/2004",
+"name": "Inderjit B",
+"schoolName": "The Ashok Leyland School",
+"physicsMarks": 86,
+"chemistryMarks": 87,
+"mathsMarks": 88
+},
+{
+"registrationNumber": "10060",
+"dob": "10/10/2004",
+"name": "Jyothi T",
+"schoolName": "Chinmaya Vidyalaya",
+"physicsMarks": 90,
+"chemistryMarks": 92,
+"mathsMarks": 93
+},
+{
+"registrationNumber": "10061",
+"dob": "11/11/2004",
+"name": "Karthik P",
+"schoolName": "National Model School",
+"physicsMarks": 85,
+"chemistryMarks": 84,
+"mathsMarks": 86
+},
+{
+"registrationNumber": "10062",
+"dob": "12/12/2004",
+"name": "Lakshmi N",
+"schoolName": "SRM Public School",
+"physicsMarks": 96,
+"chemistryMarks": 98,
+"mathsMarks": 97
+},
+{
+"registrationNumber": "10063",
+"dob": "13/01/2005",
+"name": "Manoj S",
+"schoolName": "St. Mary's School",
+"physicsMarks": 79,
+"chemistryMarks": 81,
+"mathsMarks": 78
+},
+{
+"registrationNumber": "10064",
+"dob": "14/02/2005",
+"name": "Nisha V",
+"schoolName": "Vivekananda Higher Secondary School",
+"physicsMarks": 94,
+"chemistryMarks": 96,
+"mathsMarks": 95
+},
+{
+"registrationNumber": "10065",
+"dob": "15/03/2005",
+"name": "Ojas L",
+"schoolName": "Bhavan's Rajaji Vidyashram",
+"physicsMarks": 83,
+"chemistryMarks": 85,
+"mathsMarks": 87
+},
+{
+"registrationNumber": "10066",
+"dob": "16/04/2005",
+"name": "Pooja W",
+"schoolName": "Chennai Public School",
+"physicsMarks": 91,
+"chemistryMarks": 90,
+"mathsMarks": 92
+},
+{
+"registrationNumber": "10067",
+"dob": "17/05/2005",
+"name": "Quadir E",
+"schoolName": "Montfort School",
+"physicsMarks": 75,
+"chemistryMarks": 78,
+"mathsMarks": 74
+},
+{
+"registrationNumber": "10068",
+"dob": "18/06/2005",
+"name": "Ramya D",
+"schoolName": "Kendriya Vidyalaya",
+"physicsMarks": 97,
+"chemistryMarks": 99,
+"mathsMarks": 98
+},
+{
+"registrationNumber": "10069",
+"dob": "19/07/2005",
+"name": "Sana I",
+"schoolName": "The Schram Academy",
+"physicsMarks": 80,
+"chemistryMarks": 83,
+"mathsMarks": 81
+},
+{
+"registrationNumber": "10070",
+"dob": "20/08/2005",
+"name": "Tanay J",
+"schoolName": "American International School Chennai",
+"physicsMarks": 95,
+"chemistryMarks": 94,
+"mathsMarks": 96
+},
+{
+"registrationNumber": "10071",
+"dob": "21/09/2005",
+"name": "Usha F",
+"schoolName": "Mahatma Gandhi School",
+"physicsMarks": 84,
+"chemistryMarks": 86,
+"mathsMarks": 85
+},
+{
+"registrationNumber": "10072",
+"dob": "22/10/2005",
+"name": "Varun Z",
+"schoolName": "Don Bosco School",
+"physicsMarks": 88,
+"chemistryMarks": 89,
+"mathsMarks": 90
+},
+{
+"registrationNumber": "10073",
+"dob": "23/11/2005",
+"name": "Waseem G",
+"schoolName": "Maharishi Vidya Mandir, Chetpet",
+"physicsMarks": 76,
+"chemistryMarks": 79,
+"mathsMarks": 78
+},
+{
+"registrationNumber": "10074",
+"dob": "24/12/2005",
+"name": "Xavier O",
+"schoolName": "DAV School, Adambakkam",
+"physicsMarks": 92,
+"chemistryMarks": 91,
+"mathsMarks": 93
+},
+{
+"registrationNumber": "10075",
+"dob": "25/01/2006",
+"name": "Yash L",
+"schoolName": "Sri Sankara Senior Secondary School, Adyar",
+"physicsMarks": 87,
+"chemistryMarks": 88,
+"mathsMarks": 89
+},
+{
+"registrationNumber": "10076",
+"dob": "26/02/2006",
+"name": "Zara P",
+"schoolName": "St. Bede's Anglo Indian Higher Secondary School",
+"physicsMarks": 96,
+"chemistryMarks": 97,
+"mathsMarks": 98
+},
+{
+"registrationNumber": "10077",
+"dob": "27/03/2006",
+"name": "Anand B",
+"schoolName": "PSBB K.K.Nagar",
+"physicsMarks": 81,
+"chemistryMarks": 82,
+"mathsMarks": 80
+},
+{
+"registrationNumber": "10078",
+"dob": "28/04/2006",
+"name": "Balu N",
+"schoolName": "Chinmaya Vidyalaya, Virugambakkam",
+"physicsMarks": 90,
+"chemistryMarks": 92,
+"mathsMarks": 91
+},
+{
+"registrationNumber": "10079",
+"dob": "29/05/2006",
+"name": "Chelliah K",
+"schoolName": "Kendriya Vidyalaya, IIT Campus",
+"physicsMarks": 74,
+"chemistryMarks": 77,
+"mathsMarks": 75
+},
+{
+"registrationNumber": "10080",
+"dob": "30/06/2006",
+"name": "Dinesh U",
+"schoolName": "The School KFI",
+"physicsMarks": 99,
+"chemistryMarks": 98,
+"mathsMarks": 97
+},
+{
+"registrationNumber": "10081",
+"dob": "01/07/2006",
+"name": "Gita M",
+"schoolName": "Aditya Vidyashram Residential School",
+"physicsMarks": 85,
+"chemistryMarks": 88,
+"mathsMarks": 86
+},
+{
+"registrationNumber": "10082",
+"dob": "02/08/2006",
+"name": "Hari V",
+"schoolName": "Zion Matriculation Higher Secondary School",
+"physicsMarks": 91,
+"chemistryMarks": 93,
+"mathsMarks": 90
+},
+{
+"registrationNumber": "10083",
+"dob": "03/09/2006",
+"name": "Indira D",
+"schoolName": "The American School of Chennai",
+"physicsMarks": 78,
+"chemistryMarks": 80,
+"mathsMarks": 79
+},
+{
+"registrationNumber": "10084",
+"dob": "04/10/2006",
+"name": "Jeevan S",
+"schoolName": "Chettinad Vidyashram, Chennai",
+"physicsMarks": 94,
+"chemistryMarks": 95,
+"mathsMarks": 96
+},
+{
+"registrationNumber": "10085",
+"dob": "05/11/2006",
+"name": "Kiran L",
+"schoolName": "Maharishi Vidya Mandir, Thiruvanmiyur",
+"physicsMarks": 83,
+"chemistryMarks": 85,
+"mathsMarks": 82
+},
+{
+"registrationNumber": "10086",
+"dob": "06/12/2006",
+"name": "Lalitha F",
+"schoolName": "Sishya School, OMR",
+"physicsMarks": 97,
+"chemistryMarks": 96,
+"mathsMarks": 98
+},
+{
+"registrationNumber": "10087",
+"dob": "07/01/2007",
+"name": "Murugan E",
+"schoolName": "Velammal Bodhi Campus",
+"physicsMarks": 70,
+"chemistryMarks": 72,
+"mathsMarks": 69
+},
+{
+"registrationNumber": "10088",
+"dob": "08/02/2007",
+"name": "Nandini R",
+"schoolName": "PSBB Millennium School",
+"physicsMarks": 90,
+"chemistryMarks": 91,
+"mathsMarks": 89
+},
+{
+"registrationNumber": "10089",
+"dob": "09/03/2007",
+"name": "Prabhu C",
+"schoolName": "Chennai Public School, Anna Nagar",
+"physicsMarks": 85,
+"chemistryMarks": 87,
+"mathsMarks": 84
+},
+{
+"registrationNumber": "10090",
+"dob": "10/04/2007",
+"name": "Rani H",
+"schoolName": "SBOA School, Chennai",
+"physicsMarks": 93,
+"chemistryMarks": 95,
+"mathsMarks": 92
+},
+{
+"registrationNumber": "10091",
+"dob": "11/05/2007",
+"name": "Shiva T",
+"schoolName": "St. Patrick's Matriculation Higher Secondary School",
+"physicsMarks": 79,
+"chemistryMarks": 81,
+"mathsMarks": 78
+},
+{
+"registrationNumber": "10092",
+"dob": "12/06/2007",
+"name": "Uma L",
+"schoolName": "Good Shepherd Convent Higher Secondary School",
+"physicsMarks": 96,
+"chemistryMarks": 97,
+"mathsMarks": 98
+},
+{
+"registrationNumber": "10093",
+"dob": "13/07/2007",
+"name": "Vijay K",
+"schoolName": "Holy Angels' Anglo Indian Higher Secondary School",
+"physicsMarks": 88,
+"chemistryMarks": 90,
+"mathsMarks": 89
+},
+{
+"registrationNumber": "10094",
+"dob": "14/08/2007",
+"name": "Anjali S",
+"schoolName": "Maharishi Vidya Mandir",
+"physicsMarks": 95,
+"chemistryMarks": 92,
+"mathsMarks": 94
+},
+{
+"registrationNumber": "10095",
+"dob": "15/09/2007",
+"name": "Bharath N",
+"schoolName": "The Schram Academy",
+"physicsMarks": 82,
+"chemistryMarks": 84,
+"mathsMarks": 85
+},
+{
+"registrationNumber": "10096",
+"dob": "16/10/2007",
+"name": "Chandrika A",
+"schoolName": "DAV Public School",
+"physicsMarks": 99,
+"chemistryMarks": 98,
+"mathsMarks": 99
+},
+{
+"registrationNumber": "10097",
+"dob": "17/11/2007",
+"name": "Dinesh P",
+"schoolName": "Vani Vidyalaya",
+"physicsMarks": 76,
+"chemistryMarks": 79,
+"mathsMarks": 78
+},
+{
+"registrationNumber": "10098",
+"dob": "18/12/2007",
+"name": "Evelyn K",
+"schoolName": "Velammal Vidyalaya",
+"physicsMarks": 90,
+"chemistryMarks": 92,
+"mathsMarks": 91
+},
+{
+"registrationNumber": "10099",
+"dob": "19/01/2008",
+"name": "Frank S",
+"schoolName": "PSBB Senior Secondary School",
+"physicsMarks": 85,
+"chemistryMarks": 87,
+"mathsMarks": 86
+},
+{
+"registrationNumber": "10100",
+"dob": "20/02/2008",
+"name": "Gowri M",
+"schoolName": "St. John's International Residential School",
+"physicsMarks": 94,
+"chemistryMarks": 96,
+"mathsMarks": 95
+}
+]

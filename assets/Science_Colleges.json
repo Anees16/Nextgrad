@@ -1,0 +1,894 @@
+[
+  {
+    "name": "Loyola College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.loyolacollege.edu/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.C.A.",
+        "cutoff": 190.0
+      }
+    ]
+  },
+  {
+    "name": "Stella Maris College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://stellamariscollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 188.0
+      }
+    ]
+  },
+  {
+    "name": "The American College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://americancollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.C.A.",
+        "cutoff": 178.0
+      }
+    ]
+  },
+  {
+    "name": "Ethiraj College for Women",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.ethirajcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.Sc. BioTech",
+        "cutoff": 185.0
+      }
+    ]
+  },
+  {
+    "name": "Madras Christian College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.mcc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Zoo",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.C.A.",
+        "cutoff": 180.0
+      }
+    ]
+  },
+  {
+    "name": "Lady Doak College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.ladydoakcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 172.0
+      }
+    ]
+  },
+  {
+    "name": "M.O.P. Vaishnav College for Women",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.mopvc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. IT",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.Sc. ECS",
+        "cutoff": 188.0
+      }
+    ]
+  },
+  {
+    "name": "Queen Mary's College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.queenmarys.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. Home Sci",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "The New College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.thenewcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Guru Nanak College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.gurunanakcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Dwaraka Doss Goverdhan Doss Vaishnav College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.dgvaishnavcollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Sc. BioTech",
+        "cutoff": 182.0
+      }
+    ]
+  },
+  {
+    "name": "Presidency College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "http://www.presidencycollegechennai.com/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 180.0
+      }
+    ]
+  },
+  {
+    "name": "Justice Basheer Ahmed Sayeed College for Women",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.jbascollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 182.0
+      }
+    ]
+  },
+  {
+    "name": "The Madura College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.maduracollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "Mannar Thirumalai Naicker College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "http://mtnc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Sourashtra College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://sourashtracollege.org/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.C.A.",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "Arul Anandar College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "http://aacta.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 160.0
+      }
+    ]
+  },
+  {
+    "name": "St. Joseph's College of Arts and Science",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.stjosephscollege.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Soka Ikeda College of Arts and Science for Women",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.sokaike.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 172.0
+      }
+    ]
+  },
+  {
+    "name": "Sindhi College of Arts and Science",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://sindhicollege.com/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Shrimathi Devkunvar Nanalal Bhatt Vaishnav College for Women",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.sdnbvc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Sc. BioTech",
+        "cutoff": 182.0
+      }
+    ]
+  },
+  {
+    "name": "D.R.B.C.C.C. Hindu College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.drbccc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 172.0
+      }
+    ]
+  },
+  {
+    "name": "Vels University",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.velsuniv.ac.in/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Annai Violet Arts and Science College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "http://www.avasc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Pachaiyappa's College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "http://www.pachaiyappascollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 182.0
+      }
+    ]
+  },
+  {
+    "name": "Women's Christian College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://wcc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Sc. PB & PBT",
+        "cutoff": 178.0
+      }
+    ]
+  },
+  {
+    "name": "Sri Meenakshi Government College for Women",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.smgcn.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "St. Thomas College of Arts and Science",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://stthomascollege.com/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "S.I.V.E.T. College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.sivetcollege.org/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 172.0
+      }
+    ]
+  },
+  {
+    "name": "A.M. Jain College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.amjaincollege.com/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Patrician College of Arts and Science",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.patriciancollege.ac.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.Sc. Psy",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "Shri Shankarlal Sundarbai Shasun Jain College for Women",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.shasuncollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 186.0
+      }
+    ]
+  },
+  {
+    "name": "Dr. Ambedkar Government Arts College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "http://www.draga.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 158.0
+      }
+    ]
+  },
+  {
+    "name": "Government Arts College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.gacm.ac.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 158.0
+      }
+    ]
+  },
+  {
+    "name": "Nadar Mahajana Sangam S. Vellaichamy Nadar College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "http://svnc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Thiagarajar College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.tce.edu/arts",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 175.0
+      }
+    ]
+  },
+  {
+    "name": "S.R.M. Arts and Science College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://srmasc.edu.in/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 178.0
+      }
+    ]
+  },
+  {
+    "name": "Mar Gregorios College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "http://www.margregorioscollege.ac.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.C.A.",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Prince Shri Venkateshwara Arts and Science College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.psvcolleges.com/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 162.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "A.A. Arts and Science College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.aacollege.org/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 162.0
+      },
+      {
+        "name": "B.Sc. BioTech",
+        "cutoff": 158.0
+      }
+    ]
+  },
+  {
+    "name": "R.B. Gothi Jain College for Women",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "http://www.rbgjc.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "Asan Memorial College of Arts and Science",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.amcasc.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.Sc. BioTech",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "Adhi College of Arts and Science",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "https://www.adhicollege.com/arts-science/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.C.A.",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "St. Britto's College",
+    "location": "Chennai",
+    "type": "Science",
+    "websiteUrl": "http://stbrittos.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 162.0
+      }
+    ]
+  },
+  {
+    "name": "Madurai Institute of Social Sciences",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "http://miss-edu.in/",
+    "courses": [
+      {
+        "name": "B.C.A.",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 162.0
+      }
+    ]
+  },
+  {
+    "name": "Fatima College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.fatimacollegemdu.org/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.C.A.",
+        "cutoff": 172.0
+      }
+    ]
+  },
+  {
+    "name": "Yadava College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "http://yadavacollege.org/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.Sc. Chem",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Ayya Nadar Janaki Ammal College",
+    "location": "Sivakasi (close to Madurai)",
+    "type": "Science",
+    "websiteUrl": "https://www.anajacollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Sri Meenakshi Government College for Women",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.smgcn.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "P.K.N. Arts and Science College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "http://www.pkncollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Sc. Phy",
+        "cutoff": 158.0
+      }
+    ]
+  },
+  {
+    "name": "St. Justin's Arts and Science College",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.stjustins.ac.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 155.0
+      }
+    ]
+  },
+  {
+    "name": "Mangayarkarasi College of Arts and Science",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "https://www.mangayarkarasicollege.org/",
+    "courses": [
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 168.0
+      }
+    ]
+  },
+  {
+    "name": "V.H.N.S.N. College",
+    "location": "Virudhunagar",
+    "type": "Science",
+    "websiteUrl": "http://www.vhnsn.in/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.Sc. Maths",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Senthamarai College of Arts and Science",
+    "location": "Madurai",
+    "type": "Science",
+    "websiteUrl": "http://senthamaraicollege.org/",
+    "courses": [
+      {
+        "name": "B.Sc. CS",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.Sc. VisCom",
+        "cutoff": 155.0
+      }
+    ]
+  }
+]

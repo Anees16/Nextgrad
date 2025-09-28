@@ -1,0 +1,2690 @@
+[
+  {
+    "name": "College of Engineering, Guindy (Anna University, Chennai)",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.annauniv.edu/ceg/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 199.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 198.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 197.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 196.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 198.0
+      },
+      {
+        "name": "B.Tech. Materials Science and Engg.",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.Tech. Production/Manufacturing Engg.",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Mechatronics/Instrumentation",
+        "cutoff": 194.5
+      }
+    ]
+  },
+  {
+    "name": "Thiagarajar College of Engineering",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.tce.edu/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 198.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 197.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 196.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 197.5
+      },
+      {
+        "name": "B.E. Mechatronics Engg.",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Instrumentation and Control",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Aeronautical/Automobile",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Applied Electronics / Embedded Systems",
+        "cutoff": 190.5
+      }
+    ]
+  },
+  {
+    "name": "SSN College of Engineering",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.ssn.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 199.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 198.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 198.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 197.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 196.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.E. AI / Data Science",
+        "cutoff": 197.5
+      },
+      {
+        "name": "B.E. Cyber Security / Info. Security",
+        "cutoff": 196.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.Tech. Comp. Sci. (AI & ML)",
+        "cutoff": 197.0
+      }
+    ]
+  },
+  {
+    "name": "Velammal College of Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.velammal.edu.in/vcet/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Comp. Sci. (AI/DS)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 183.5
+      }
+    ]
+  },
+  {
+    "name": "Rajalakshmi Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.rajalakshmi.org/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 196.5
+      },
+      {
+        "name": "B.E. Comp. Sci. (Data Science)",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.E. AI & Machine Learning (AI/ML)",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 196.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 195.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.Tech. Biotechnology / Bioinformatics",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.E. Mechatronics / Robotics",
+        "cutoff": 193.0
+      }
+    ]
+  },
+  {
+    "name": "Madras Institute of Technology (MIT), Chrompet",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.mitindia.edu/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 199.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 198.5
+      },
+      {
+        "name": "B.E. Aeronautical Engg.",
+        "cutoff": 197.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 196.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 198.0
+      },
+      {
+        "name": "B.E. Instrumentation & Control",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.E. Production Engg.",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. Applied Electronics",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 192.5
+      }
+    ]
+  },
+  {
+    "name": "SRM Valliammai Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.valliammai.co.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. AI / Data Science",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.Tech. Comp. Sci. (Business Systems)",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 187.0
+      }
+    ]
+  },
+  {
+    "name": "Meenakshi Sundararajan Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "http://www.msceng.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Artificial Intelligence",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Comp. Sci. (AI/DS)",
+        "cutoff": 190.5
+      }
+    ]
+  },
+  {
+    "name": "K.L.N. College of Engineering",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://klnce.edu/",
+    "courses": [
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 183.0
+      },
+      {
+        "name": "B.Tech. Chemical Engg.",
+        "cutoff": 182.5
+      }
+    ]
+  },
+  {
+    "name": "Panimalar Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.panimalar.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.Tech. AI & Data Science",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.Tech. Comp. Sci. (CSBS)",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.Tech. Biotechnology / Bioinformatics",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 189.0
+      }
+    ]
+  },
+  {
+    "name": "Saveetha Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.saveetha.ac.in/sec/",
+    "courses": [
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Comp. Sci. (CSBS)",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.Tech. Biotechnology",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 188.5
+      }
+    ]
+  },
+  {
+    "name": "St. Joseph's College of Engineering",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://stjosephs.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.E. Artificial Intelligence (AI)",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.Tech. Biotechnology / BioMed",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 190.0
+      }
+    ]
+  },
+  {
+    "name": "Chennai Institute of Technology",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.citchennai.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 195.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. AI / Data Science",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 191.0
+      }
+    ]
+  },
+  {
+    "name": "PSNA College of Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.psnacet.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 183.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 183.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 182.5
+      },
+      {
+        "name": "B.E. BioMedical Engg.",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 181.5
+      }
+    ]
+  },
+  {
+    "name": "Syed Ammal Engineering College",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://syedengg.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 178.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 176.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 177.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Industrial Engg.",
+        "cutoff": 174.5
+      }
+    ]
+  },
+  {
+    "name": "Madurai Institute of Engineering & Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.miet.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 174.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 174.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 173.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 172.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 171.5
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 176.0
+      }
+    ]
+  },
+  {
+    "name": "SACS MAVMM Engineering College",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://mavmmec.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 170.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 171.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 174.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 174.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 171.0
+      },
+      {
+        "name": "B.E. Automobile",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 169.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 173.5
+      }
+    ]
+  },
+  {
+    "name": "Kalasalingam Academy of Research and Education",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://kalasalingam.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.Tech. AI & Data Science",
+        "cutoff": 179.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 178.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.Tech. Chemical Engg.",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 179.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 176.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 177.5
+      }
+    ]
+  },
+  {
+    "name": "Sona College of Technology",
+    "location": "Salem",
+    "type": "Engineering",
+    "websiteUrl": "https://www.sonatech.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Mechatronics Engg.",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.Tech. Fashion Technology",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 192.0
+      }
+    ]
+  },
+  {
+    "name": "Aalim Muhammed Salegh College of Engineering",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://aalimengineering.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 183.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 182.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 183.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 181.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 181.0
+      },
+      {
+        "name": "B.E. AI/ML",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. Industrial Engg.",
+        "cutoff": 180.5
+      }
+    ]
+  },
+  {
+    "name": "Sri Sai Ram Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.sairam.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.Tech. Comp. Sci. (CSBS)",
+        "cutoff": 191.5
+      }
+    ]
+  },
+  {
+    "name": "Hindustan Institute of Technology and Science",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://hindustanuniv.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Aeronautical Engg.",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.E. Comp. Sci. (Cyber Security)",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.Tech. Biotechnology / BioMed",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. AI/ML",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 191.0
+      }
+    ]
+  },
+  {
+    "name": "Jerusalem College of Engineering",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://jerusalemengg.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Industrial Engg.",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 185.5
+      }
+    ]
+  },
+  {
+    "name": "Sri Sairam Institute of Technology",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.sairamit.edu.in/",
+    "courses": [
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 188.0
+      }
+    ]
+  },
+  {
+    "name": "Easwari Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.easariengg.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 193.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 188.5
+      }
+    ]
+  },
+  {
+    "name": "Dhanalakshmi Srinivasan College of Engineering",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.dscet.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 188.5
+      }
+    ]
+  },
+  {
+    "name": "Ultra College of Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://ultracollege.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 174.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 174.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 173.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 172.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 173.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 171.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 171.0
+      }
+    ]
+  },
+  {
+    "name": "Pandian Saraswathi Yadav Engineering College",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://psyec.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 177.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 181.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 179.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 180.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 178.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 176.5
+      }
+    ]
+  },
+  {
+    "name": "Adhi College of Engineering and Technology",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.adhicollege.com/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. AI/ML",
+        "cutoff": 187.0
+      }
+    ]
+  },
+  {
+    "name": "Sri Krishna College of Engineering and Technology",
+    "location": "Coimbatore",
+    "type": "Engineering",
+    "websiteUrl": "https://skcet.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. AI & Data Science (AI/DS)",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 193.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 192.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 192.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 194.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 191.5
+      },
+      {
+        "name": "B.Tech. Biotechnology",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 189.5
+      }
+    ]
+  },
+  {
+    "name": "Dhaanish Ahmed College of Engineering",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://dhaanish.in/",
+    "courses": [
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 180.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 183.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 181.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 182.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 181.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 179.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 179.0
+      }
+    ]
+  },
+  {
+    "name": "SRM Institute of Science and Technology (Kattankulathur)",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.srmist.edu.in/",
+    "courses": [
+      {
+        "name": "B.Tech. Computer Science and Engg. (CSE)",
+        "cutoff": 198.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 198.0
+      },
+      {
+        "name": "B.Tech. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 197.5
+      },
+      {
+        "name": "B.Tech. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 196.5
+      },
+      {
+        "name": "B.Tech. Mechanical Engg.",
+        "cutoff": 195.5
+      },
+      {
+        "name": "B.Tech. Civil Engg.",
+        "cutoff": 194.5
+      },
+      {
+        "name": "B.Tech. AI & Data Science",
+        "cutoff": 197.0
+      },
+      {
+        "name": "B.Tech. Comp. Sci. (CSBS)",
+        "cutoff": 196.0
+      },
+      {
+        "name": "B.Tech. Biomedical Engg.",
+        "cutoff": 195.0
+      },
+      {
+        "name": "B.Tech. Aerospace / Aeronautical",
+        "cutoff": 194.0
+      }
+    ]
+  },
+  {
+    "name": "Raja College of Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.rajacollege.com/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 172.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 170.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 171.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 169.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 171.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 169.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 168.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 171.0
+      }
+    ]
+  },
+  {
+    "name": "Mount Zion College of Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "http://www.mountzioncollege.org/",
+    "courses": [
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 167.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 168.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 166.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 167.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 166.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 165.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 164.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 167.0
+      }
+    ]
+  },
+  {
+    "name": "Vels Institute of Science, Technology and Advanced Studies (VISTAS)",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.velsuniv.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. BioMedical Engg.",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Aerospace / Aeronautical",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 185.0
+      }
+    ]
+  },
+  {
+    "name": "Karpagam College of Engineering",
+    "location": "Coimbatore",
+    "type": "Engineering",
+    "websiteUrl": "https://kce.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 184.5
+      }
+    ]
+  },
+  {
+    "name": "Arulmurugan College of Engineering",
+    "location": "Karur",
+    "type": "Engineering",
+    "websiteUrl": "http://www.arulmurugan.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 170.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 169.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 169.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 170.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 168.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 167.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "Francis Xavier Engineering College",
+    "location": "Tirunelveli",
+    "type": "Engineering",
+    "websiteUrl": "https://www.francisxavier.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 185.0
+      }
+    ]
+  },
+  {
+    "name": "Jawahar Engineering College",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "http://www.jawaharengg.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 167.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 167.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 169.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 168.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 169.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 166.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 166.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 167.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 169.0
+      }
+    ]
+  },
+  {
+    "name": "P.T.R. College of Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://ptr.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 174.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 174.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 173.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 171.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 173.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 171.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 170.5
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 173.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 170.0
+      }
+    ]
+  },
+  {
+    "name": "S.A. Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://saec.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 191.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Artificial Intelligence",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 186.5
+      }
+    ]
+  },
+  {
+    "name": "Adhiparasakthi Engineering College",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.adhiparasakthi.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 177.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 177.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 176.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 177.0
+      }
+    ]
+  },
+  {
+    "name": "J.J. College of Engineering and Technology",
+    "location": "Trichy",
+    "type": "Engineering",
+    "websiteUrl": "https://jjcet.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 183.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 183.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 182.5
+      }
+    ]
+  },
+  {
+    "name": "Meenakshi College of Engineering",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.meenakshi.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 190.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 189.0
+      }
+    ]
+  },
+  {
+    "name": "St. Mother Theresa Engineering College",
+    "location": "Thoothukudi",
+    "type": "Engineering",
+    "websiteUrl": "https://smtce.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 165.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 164.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 164.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 165.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 165.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 163.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 164.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 163.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 165.0
+      }
+    ]
+  },
+  {
+    "name": "Sree Sastha Institute of Engineering and Technology",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://sasthaengg.com/",
+    "courses": [
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 184.5
+      }
+    ]
+  },
+  {
+    "name": "P.S.R. Engineering College",
+    "location": "Sivakasi",
+    "type": "Engineering",
+    "websiteUrl": "https://www.psr.edu.in/",
+    "courses": [
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 174.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 173.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 176.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 174.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 173.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 172.5
+      }
+    ]
+  },
+  {
+    "name": "KCG College of Technology",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://kcgcollege.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 190.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 185.5
+      }
+    ]
+  },
+  {
+    "name": "M. Kumarasamy College of Engineering",
+    "location": "Karur",
+    "type": "Engineering",
+    "websiteUrl": "https://mkce.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 178.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 180.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 177.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 179.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 176.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 178.0
+      }
+    ]
+  },
+  {
+    "name": "Adhiyamaan College of Engineering",
+    "location": "Hosur",
+    "type": "Engineering",
+    "websiteUrl": "https://adhiyamaan.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 184.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 183.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 183.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 182.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 182.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 184.5
+      }
+    ]
+  },
+  {
+    "name": "Agni College of Technology",
+    "location": "Chennai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.agnicollege.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 185.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 184.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 184.0
+      }
+    ]
+  },
+  {
+    "name": "Mepco Schlenk Engineering College",
+    "location": "Sivakasi",
+    "type": "Engineering",
+    "websiteUrl": "https://www.mepcoeng.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 189.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 189.0
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 188.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 187.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 186.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 187.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 186.0
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 188.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 185.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 185.0
+      }
+    ]
+  },
+  {
+    "name": "SRM Madurai College for Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.srm.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 178.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 177.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 176.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.E. AI & Data Science",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 174.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 174.0
+      }
+    ]
+  },
+  {
+    "name": "Mangayarkarasi College of Engineering",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://mangayarkarasi.edu.in/",
+    "courses": [
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 160.0
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 161.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 163.0
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 162.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 162.0
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 161.5
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 160.5
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 159.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 162.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 159.0
+      }
+    ]
+  },
+  {
+    "name": "Infant Jesus College of Engineering",
+    "location": "Tirunelveli",
+    "type": "Engineering",
+    "websiteUrl": "https://ijce.ac.in/",
+    "courses": [
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 178.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 177.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 176.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 175.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 176.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 178.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 175.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 174.5
+      },
+      {
+        "name": "B.E. AI/DS",
+        "cutoff": 177.0
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 174.0
+      }
+    ]
+  },
+  {
+    "name": "Fatima Michael College of Engineering and Technology",
+    "location": "Madurai",
+    "type": "Engineering",
+    "websiteUrl": "https://www.fmicet.com/",
+    "courses": [
+      {
+        "name": "B.E. AI & Machine Learning (AI/ML)",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.E. Computer Science and Engg. (CSE)",
+        "cutoff": 172.5
+      },
+      {
+        "name": "B.E. Electronics and Comm. Engg. (ECE)",
+        "cutoff": 171.5
+      },
+      {
+        "name": "B.E. Mechanical Engg.",
+        "cutoff": 170.0
+      },
+      {
+        "name": "B.E. Civil Engg.",
+        "cutoff": 169.5
+      },
+      {
+        "name": "B.E. Electrical and Electronics Engg. (EEE)",
+        "cutoff": 170.5
+      },
+      {
+        "name": "B.Tech. Information Technology (IT)",
+        "cutoff": 172.0
+      },
+      {
+        "name": "B.E. Mechatronics",
+        "cutoff": 169.0
+      },
+      {
+        "name": "B.E. Biomedical Engg.",
+        "cutoff": 168.5
+      },
+      {
+        "name": "B.E. Automobile Engg.",
+        "cutoff": 168.0
+      }
+    ]
+  }
+]

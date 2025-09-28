@@ -1,0 +1,47 @@
+name: new_nextgrad_project
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  intl: ^0.18.1
+  url_launcher: ^6.3.2
+  introduction_screen: ^3.1.12
+  shared_preferences: ^2.2.3
+  share_plus: ^8.0.0
+  font_awesome_flutter: ^10.1.0
+  http: ^1.1.1
+  intl_phone_field: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo1.png
+    - assets/bgimg.jpeg
+    - assets/slide1_img.jpg
+    - assets/nextimg.jpg
+    - assets/profilee.webp
+    - assets/iit_madras.png
+    - assets/anna_university.png
+    - assets/onboard1.jpg
+    - assets/onboard2.jpg
+    - assets/onboard3.jpg
+    - assets/Tnea_image.png
+    - assets/students.json
+    - assets/engineering_colleges.json
+    - assets/arts_colleges.json
+    - assets/Science_Colleges.json
